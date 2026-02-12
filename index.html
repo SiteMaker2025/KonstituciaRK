@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тест о Конституции РК</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<div class="input-screen active" id="inputScreen">
+<div class="title">Введите ФИ</div>
+<input type="text" id="username" placeholder="Фамилия Имя">
+<button onclick="startQuiz()">Начать тест</button>
+</div>
+
+<div class="quiz-screen" id="quizScreen">
+<div class="progress" id="progress"></div>
+<div class="question" id="question"></div>
+<div class="answers" id="answers"></div>
+</div>
+
+<div class="result-screen" id="resultScreen">
+<div class="title">Результат</div>
+<div class="result-name" id="resultName"></div>
+<div class="result-score" id="resultScore"></div>
+<div class="leaderboard">
+<h3>Список результатов</h3>
+<div id="leaders"></div>
+</div>
+<button onclick="restartQuiz()">Пройти заново</button>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
